@@ -1,0 +1,16 @@
+Feature ID,Feature Name,Planned Release,Business Value,Status
+FEAT-001,Advanced Analytics,Q3 2026,9,Planned
+FEAT-002,Custom Reports,Q3 2026,8,In Progress
+FEAT-003,Mobile Application,Q4 2026,8,Planned
+FEAT-004,Salesforce Integration,Q3 2026,10,In Progress
+FEAT-005,Slack Integration,Q4 2026,7,Planned
+FEAT-006,SSO Authentication,Q3 2026,10,Planned
+FEAT-007,Real-Time Notifications,Q4 2026,8,Planned
+FEAT-008,Advanced Search,Q1 2027,7,Planned
+FEAT-009,Flexible Billing,Q1 2027,8,Planned
+FEAT-010,Role-Based Access,Q3 2026,9,Released
+FEAT-011,AI-Powered Insights,Q4 2026,10,Planned
+FEAT-012,Dashboard Customization,Q4 2026,8,In Progress
+FEAT-013,API Improvements,Q1 2027,9,Planned
+FEAT-014,Performance Optimization,Q3 2026,10,In Progress
+FEAT-015,Workflow Automation,Q1 2027,9,Planned
